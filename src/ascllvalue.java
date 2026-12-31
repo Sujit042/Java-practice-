@@ -1,0 +1,15 @@
+
+import java.util.Scanner;
+public class ascllvalue {
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("enter charecter: ");
+        char ch=sc.next().charAt(0);
+        System.out.println(ch);
+        int x=(int)ch;
+        System.out.println(x);
+
+
+
+    }
+}
